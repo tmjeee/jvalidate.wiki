@@ -73,7 +73,9 @@ To use a custom `Validator` just extends it from `Validator` interface
         // r = the resolver that we use to register error (if any)
       
        if (!isValid(o)) {
-           r.register(name, format("%s has been flagged as an error, it cannot be %s", name, o));
+           r.register(name, 
+               format("%s has been flagged as an error, it cannot be %s", 
+                     name, o));
        }
      }
  }
