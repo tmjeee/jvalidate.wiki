@@ -1,7 +1,28 @@
 [![Build Status](https://travis-ci.org/tmjeee/mata.svg?branch=master)](https://travis-ci.org/tmjeee/mata) [![Coverage Status](https://coveralls.io/repos/github/tmjeee/mata/badge.svg?branch=master)](https://coveralls.io/github/tmjeee/mata?branch=master)[![Codacy Badge](https://api.codacy.com/project/badge/grade/49f5a6a42c1a4effadc17cb7220fa33b)](https://www.codacy.com/app/tmjeee/mata)[![Stories in Ready](https://badge.waffle.io/tmjeee/mata.svg?label=ready&title=Ready)](http://waffle.io/tmjeee/mata)
 
 # Introduction 
-Mata is a simple java validation framework. 
+Mata is a small and simple java validation framework that can run in normal java app and Android app.
+
+
+# Objective
+This project is also to experiment and demonstrate the tools / frameworks / infrastructures 
+that could be used to cultivate a remote & distributed collaboration between developers.
+
+To collaborate effectively in a remote environment, we'd need :-
+
+### [GitHub](www.github.com)
+
+### [Travis CI](www.travis.org)
+
+### [Coveralls](www.coveralls.io)
+
+### [Codacy](www.codacy.com)
+
+### [Waffle IO](www.waffle.io)
+
+### [Review Ninja](www.review.ninja)
+
+### Contribution Workflow 
 
 
 # Usage
