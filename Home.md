@@ -22,6 +22,8 @@ To collaborate effectively in a remote environment, we'd need :-
 
 ### [Review Ninja](www.review.ninja)
 
+### [Gitter](www.gitter.im)
+
 ### Contribution Workflow 
 
 
