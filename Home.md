@@ -1,10 +1,11 @@
 [![Build Status](https://travis-ci.org/tmjeee/mata.svg?branch=master)](https://travis-ci.org/tmjeee/mata) [![Coverage Status](https://coveralls.io/repos/github/tmjeee/mata/badge.svg?branch=master)](https://coveralls.io/github/tmjeee/mata?branch=master)[![Codacy Badge](https://api.codacy.com/project/badge/grade/49f5a6a42c1a4effadc17cb7220fa33b)](https://www.codacy.com/app/tmjeee/mata)[![Stories in Ready](https://badge.waffle.io/tmjeee/mata.svg?label=ready&title=Ready)](http://waffle.io/tmjeee/mata)
 
 # Introduction 
-Mata is a simple validation framework. 
+Mata is a simple java validation framework. 
 
 
 # Usage
+### General 
 To add validators and validate using a common root object `testObject` :
 ```java
  Integer anInteger = getService().findMyInteger(); // an integer from some source
@@ -29,6 +30,7 @@ To add validators and validate using a common root object `testObject` :
  }
 ```
 
+### Switch `Resolver` 
 To change the way we gather validation, we plugin in a `Resolver` eg. in Android app we can do :
 ```
    Validation validation = 
@@ -59,4 +61,20 @@ To change the way we gather validation, we plugin in a `Resolver` eg. in Android
          // get called once after all the validations are done.
        }
    });
+```
+
+### Custom validator
+To use a custom `Validator` just extends it from `Validator` interface
+```
+ public class MyValidator implements Validator {
+     public void validate(Object o, String name, Resolver r) {
+        // o = the actual object to validate against
+        // name = the logical name given 
+        // r = the resolver that we use to register error (if any)
+      
+       if (!isValid(o)) {
+           r.register(name, format("%s has been flagged as an error, it cannot be %s", name, o));
+       }
+     }
+ }
 ```
