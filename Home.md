@@ -1,4 +1,5 @@
-[![Build Status](https://travis-ci.org/tmjeee/mata.svg?branch=master)](https://travis-ci.org/tmjeee/mata) [![Coverage Status](https://coveralls.io/repos/github/tmjeee/mata/badge.svg?branch=master)](https://coveralls.io/github/tmjeee/mata?branch=master)[![Codacy Badge](https://api.codacy.com/project/badge/grade/49f5a6a42c1a4effadc17cb7220fa33b)](https://www.codacy.com/app/tmjeee/mata)[![Stories in Ready](https://badge.waffle.io/tmjeee/mata.svg?label=ready&title=Ready)](http://waffle.io/tmjeee/mata)
+[![Build Status](https://travis-ci.org/tmjeee/mata.svg?branch=master)](https://travis-ci.org/tmjeee/mata) [![Coverage Status](https://coveralls.io/repos/github/tmjeee/mata/badge.svg?branch=master)](https://coveralls.io/github/tmjeee/mata?branch=master)[![Codacy Badge](https://api.codacy.com/project/badge/grade/49f5a6a42c1a4effadc17cb7220fa33b)](https://www.codacy.com/app/tmjeee/mata)[![Stories in Ready](https://badge.waffle.io/tmjeee/mata.svg?label=ready&title=Ready)](http://waffle.io/tmjeee/mata) [![Join the chat at https://gitter.im/tmjeee/mata](https://badges.gitter.im/tmjeee/mata.svg)](https://gitter.im/tmjeee/mata?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
 
 # Introduction 
 Mata is a small and simple java validation framework that can run in normal java app and Android app.
