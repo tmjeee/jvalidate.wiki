@@ -108,3 +108,12 @@ To use a custom `Validator` just extends it from `Validator` interface
      }
  }
 ```
+
+# Build in Validators
+| Validator | Description |
+| --------- | ----------- |
+| `Validators.notEmpty()` | validated parameter should not be null or empty (it's `toString()`) method |
+| `Validators.lessThan(int)` | validated parameter should be less than int given, if it is null or empty, it is ignored |
+| `Validators.lessThanOrEquals(int)` | validated parameter should be less than or equals int given, if it is null or empty, it is ignored |
+| `Validators.greaterThan(int)` | validated parameter should be greater than int given, if it is null or empty, it is ignored |
+| `Validators.greaterThanOrEquals(int)` | validated parameter should be greater than or equals int given, if it is null or empty, it is ignored |
