@@ -91,6 +91,35 @@ To change the way we gather validation, we plugin in a `Resolver` eg. in Android
    });
 ```
 
+Or 
+
+```
+  new ValidatorBuilder() 
+      .withPair("parameter1", getParameter1())
+          .addValidator(Validators.notEmpty())
+          .addValidator(Validators.greaterThan(5))
+      .withPair("parameter2", getParameter1())
+          .addValidator(Validators.greaterThan(5))
+          .addValidator(Valdiators.lessThan(10))
+      .build()
+      .validate(new Resolver() {
+           @Override
+           public void registerError(String name, String error) {
+                switch(name) {
+                     case "parameter1": {
+                         EditText param1EditText = (EditText) findViewById(R.id.param1);
+                         param1EditText.setError(error);
+                     }
+                     case "parameter2": {
+                         EditText param2EditText = (EditText) findViewById(R.id.param2);
+                         param2EditText.setError(error);
+                     }
+                }
+           }
+           @Override public void done() {}
+      });
+```
+
 ### Custom validator
 To use a custom `Validator` just extends it from `Validator` interface
 ```
