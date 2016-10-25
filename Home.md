@@ -132,9 +132,13 @@ To use a custom `Validator` just extends it from `Validator` interface
       
        if (!isValid(o)) {
            r.registerError(name, 
-               format("%s has been flagged as an error, it cannot be %s", 
+               format("%s has been flagged as an error, given value %s is invalid", 
                      name, o));
        }
+     }
+
+     private boolean isValid(Object o) {
+       // perform validation on o
      }
  }
 ```
