@@ -41,14 +41,14 @@ To add validators and validate using a common root object `testObject` :
 
  try {
    new ValidationBuilder()
+     .withPair("anInteger", anInteger)  // validate against an adhoc anInteger object
+           .addValidator(Validators.notEmpty())
+           .addValidator(Validators.lessThan(10))
      .using(testObject)
         .withField("field1")  // eg. int field, in a testObject
            .addValidator(Validators.notEmpty())
            .addValidator(Validators.lessThan(10))
         .withMethod("method") // eg. method(), must not have arguments
-           .addValidator(Validators.notEmpty())
-           .addValidator(Validators.lessThan(10))
-        .withPair("anInteger", anInteger)  // validate against an adhoc anInteger object
            .addValidator(Validators.notEmpty())
            .addValidator(Validators.lessThan(10))
      .build()  // now we have a Validation object
@@ -64,14 +64,14 @@ To change the way we gather validation, we plugin in a `Resolver` eg. in Android
 ```
    Validation validation = 
        new ValidationBuilder()
+         .withPair("threshold", anInteger)  
+               .addValidator(Validators.notEmpty())
+               .addValidator(Validators.lessThan(10))
          .using(testObject)
             .withField("balance")  
                .addValidator(Validators.notEmpty())
                .addValidator(Validators.lessThan(10))
             .withMethod("limit") 
-               .addValidator(Validators.notEmpty())
-               .addValidator(Validators.lessThan(10))
-            .withPair("threshold", anInteger)  
                .addValidator(Validators.notEmpty())
                .addValidator(Validators.lessThan(10))
          .build()
