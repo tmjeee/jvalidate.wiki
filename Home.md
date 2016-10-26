@@ -6,31 +6,8 @@
 [![ReviewNinja](https://app.review.ninja/50481591/badge)](https://app.review.ninja/tmjeee/mata)
 
 
-# Introduction 
-Mata is a small and simple java validation framework that can run in normal java app and Android app.
-
-
-# Objective
-This project is also to experiment and demonstrate the tools / frameworks / infrastructures 
-that could be used to cultivate a remote & distributed collaboration between developers.
-
-To collaborate effectively in a remote environment, we'd need :-
-
-### [GitHub](www.github.com)
-
-### [Travis CI](www.travis.org)
-
-### [Coveralls](www.coveralls.io)
-
-### [Codacy](www.codacy.com)
-
-### [Waffle IO](www.waffle.io)
-
-### [Review Ninja](www.review.ninja)
-
-### [Gitter](www.gitter.im)
-
-### Contribution Workflow 
+# Introduction / Objective 
+This is a small and simple java validation framework that can run in normal java app and Android app.
 
 
 # Usage
